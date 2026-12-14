@@ -1,0 +1,11 @@
+section{
+    background-color: pink;
+    width: 302px;
+}
+
+div{
+    border: 1px solid black;
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+}

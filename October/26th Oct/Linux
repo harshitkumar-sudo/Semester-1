@@ -1,0 +1,15 @@
+1. ls -l
+2. User: read, write execute
+   group: read and execute
+   others: only read
+3. r- read, w-write, x- execute
+4. User,Group,others
+5. 
+6. can read write and execute
+7. read and execute
+8. only read
+9. using chmod
+10. chmod u+x filename
+11. chmod u-w filename
+12. chmod g+r filename
+13. chmod o-r 

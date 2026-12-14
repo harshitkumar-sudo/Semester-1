@@ -1,0 +1,35 @@
+section{
+    border: 2px solid black;
+    width: 300px; height: 300px;
+    background-color: pink;
+}
+
+div{
+    /* margin: auto; */
+    text-align: center;
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+}
+
+.my-div2{
+    position: relative;
+    left: 100px;
+}
+
+.my-div3{
+    position: relative;
+    left: 200px;
+}
+
+.my-div4{
+    position: relative;
+    bottom: 100px;
+}
+
+.my-div5{
+    position: relative;
+    left: 200px;
+    bottom: 406px; 
+}

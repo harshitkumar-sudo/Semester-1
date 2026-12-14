@@ -1,0 +1,14 @@
+h2{
+    color: rgb(10, 144, 66);
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid red;
+    border: 3px dotted blue;
+    border: 2px dashed green;
+    border-radius: 50% ;
+
+    /* last one prevails over other border styles */
+}

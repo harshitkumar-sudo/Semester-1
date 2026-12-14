@@ -1,0 +1,28 @@
+<!-- General Priority Order For CSS: Inline > Internal > External -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>  
+    <style>
+        h1 {
+            color: red;
+        }
+        h2 {
+            color: peachpuff;
+        }
+        </style>
+    <link rel="stylesheet" href="style.css">
+    <!-- While Comparing Internal and External CSS, The one which will be later in the code will be of higer priority -->
+</head>
+<body>
+    <h1 style="color: blue">Hello, World!</h1>
+    <!-- Inline CSS is highest in Priority and will prevail over all other types of CSS if it is present -->
+    <h2>Welcome to the World of CSS</h2>
+
+    <div>
+        Box
+    </div>
+</body>
+</html>

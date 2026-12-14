@@ -1,0 +1,12 @@
+START
+    INPUT marks
+    IF marks >= 90 THEN
+        OUTPUT 'A'
+    ELSE IF marks >= 70 THEN
+        OUTPUT 'B'
+    ELSE IF marks >= 40 THEN
+        OUTPUT 'C'
+    ELSE
+        OUTPUT 'F'
+    END IF
+STOP
